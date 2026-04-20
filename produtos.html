@@ -1,0 +1,488 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Produtos - BackStage</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="image/images.jpg" />
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header class="header">
+      <div class="container">
+        <div class="header-top">
+          <div class="logo">
+            <h1>BackStage</h1>
+            <p class="tagline">Moda Masculina Premium</p>
+          </div>
+          <div class="header-right">
+            <input
+              type="text"
+              class="search-box"
+              placeholder="Buscar produtos..."
+            />
+            <div class="cart">
+              <span class="cart-icon">🛒</span>
+              <span class="cart-count">0</span>
+            </div>
+            <div class="user-menu">
+              <span class="user-icon">👤</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- NAVEGAÇÃO -->
+        <nav class="navbar">
+          <ul>
+            <li><a href="index.html#home">Home</a></li>
+            <li><a href="index.html#categorias">Categorias</a></li>
+            <li><a href="index.html#promocoes">Promoções</a></li>
+            <li><a href="index.html#sobre">Sobre</a></li>
+            <li><a href="index.html#contato">Contato</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- SEÇÃO DE PRODUTOS -->
+    <section class="produtos-section">
+      <div class="container">
+        <h2 id="categoria-titulo">Produtos</h2>
+
+        <div class="category-tabs">
+          <button class="tab-btn active" data-category="camisetas">
+            👕 Camisetas
+          </button>
+          <button class="tab-btn" data-category="calcas">👖 Calças</button>
+          <button class="tab-btn" data-category="jaquetas">🧥 Jaquetas</button>
+          <button class="tab-btn" data-category="tenis">👟 Tênis</button>
+          <button class="tab-btn" data-category="acessorios">
+            🧢 Acessórios
+          </button>
+        </div>
+
+        <!-- CONTEÚDO DAS ABAS -->
+        <div class="tab-content">
+          <!-- Aba Camisetas -->
+          <div id="camisetas" class="tab-pane active">
+            <div class="produtos-grid">
+              <div class="produto-card">
+                <div class="produto-img">👕</div>
+                <h3>Camiseta Premium Preta</h3>
+                <p class="categoria-tag">Camisetas</p>
+                <div class="preco">
+                  <span class="preco-original">R$ 89,90</span>
+                  <span class="preco-desconto">R$ 59,90</span>
+                </div>
+                <div class="rating">⭐⭐⭐⭐⭐ (145)</div>
+                <button
+                  class="btn-add-cart"
+                  data-nome="Camiseta Premium Preta"
+                  data-preco="59.90"
+                >
+                  Adicionar ao Carrinho
+                </button>
+              </div>
+              <div class="produto-card">
+                <div class="produto-img">👕</div>
+                <h3>Camiseta Básica Branca</h3>
+                <p class="categoria-tag">Camisetas</p>
+                <div class="preco">
+                  <span class="preco-original">R$ 69,90</span>
+                  <span class="preco-desconto">R$ 49,90</span>
+                </div>
+                <div class="rating">⭐⭐⭐⭐ (89)</div>
+                <button
+                  class="btn-add-cart"
+                  data-nome="Camiseta Básica Branca"
+                  data-preco="49.90"
+                >
+                  Adicionar ao Carrinho
+                </button>
+              </div>
+              <div class="produto-card">
+                <div class="produto-img">👕</div>
+                <h3>Camiseta Estampada Azul</h3>
+                <p class="categoria-tag">Camisetas</p>
+                <div class="preco">
+                  <span class="preco-original">R$ 79,90</span>
+                  <span class="preco-desconto">R$ 54,90</span>
+                </div>
+                <div class="rating">⭐⭐⭐⭐⭐ (234)</div>
+                <button
+                  class="btn-add-cart"
+                  data-nome="Camiseta Estampada Azul"
+                  data-preco="54.90"
+                >
+                  Adicionar ao Carrinho
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Aba Calças -->
+          <div id="calcas" class="tab-pane">
+            <div class="produtos-grid">
+              <div class="produto-card">
+                <div class="produto-img">👖</div>
+                <h3>Calça Jeans Slim</h3>
+                <p class="categoria-tag">Calças</p>
+                <div class="preco">
+                  <span class="preco-original">R$ 149,90</span>
+                  <span class="preco-desconto">R$ 99,90</span>
+                </div>
+                <div class="rating">⭐⭐⭐⭐⭐ (567)</div>
+                <button
+                  class="btn-add-cart"
+                  data-nome="Calça Jeans Slim"
+                  data-preco="99.90"
+                >
+                  Adicionar ao Carrinho
+                </button>
+              </div>
+              <div class="produto-card">
+                <div class="produto-img">👖</div>
+                <h3>Calça Chino Bege</h3>
+                <p class="categoria-tag">Calças</p>
+                <div class="preco">
+                  <span class="preco-original">R$ 139,90</span>
+                  <span class="preco-desconto">R$ 89,90</span>
+                </div>
+                <div class="rating">⭐⭐⭐⭐ (234)</div>
+                <button
+                  class="btn-add-cart"
+                  data-nome="Calça Chino Bege"
+                  data-preco="89.90"
+                >
+                  Adicionar ao Carrinho
+                </button>
+              </div>
+              <div class="produto-card">
+                <div class="produto-img">👖</div>
+                <h3>Calça Social Cinza</h3>
+                <p class="categoria-tag">Calças</p>
+                <div class="preco">
+                  <span class="preco-original">R$ 169,90</span>
+                  <span class="preco-desconto">R$ 119,90</span>
+                </div>
+                <div class="rating">⭐⭐⭐⭐⭐ (145)</div>
+                <button
+                  class="btn-add-cart"
+                  data-nome="Calça Social Cinza"
+                  data-preco="119.90"
+                >
+                  Adicionar ao Carrinho
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Aba Jaquetas -->
+          <div id="jaquetas" class="tab-pane">
+            <div class="produtos-grid">
+              <div class="produto-card">
+                <div class="produto-img">🧥</div>
+                <h3>Jaqueta Bomber</h3>
+                <p class="categoria-tag">Jaquetas</p>
+                <div class="preco">
+                  <span class="preco-original">R$ 259,90</span>
+                  <span class="preco-desconto">R$ 179,90</span>
+                </div>
+                <div class="rating">⭐⭐⭐⭐ (234)</div>
+                <button
+                  class="btn-add-cart"
+                  data-nome="Jaqueta Bomber"
+                  data-preco="179.90"
+                >
+                  Adicionar ao Carrinho
+                </button>
+              </div>
+              <div class="produto-card">
+                <div class="produto-img">🧥</div>
+                <h3>Jaqueta Jeans</h3>
+                <p class="categoria-tag">Jaquetas</p>
+                <div class="preco">
+                  <span class="preco-original">R$ 199,90</span>
+                  <span class="preco-desconto">R$ 139,90</span>
+                </div>
+                <div class="rating">⭐⭐⭐⭐⭐ (345)</div>
+                <button
+                  class="btn-add-cart"
+                  data-nome="Jaqueta Jeans"
+                  data-preco="139.90"
+                >
+                  Adicionar ao Carrinho
+                </button>
+              </div>
+              <div class="produto-card">
+                <div class="produto-img">🧥</div>
+                <h3>Casaco Inverno</h3>
+                <p class="categoria-tag">Jaquetas</p>
+                <div class="preco">
+                  <span class="preco-original">R$ 299,90</span>
+                  <span class="preco-desconto">R$ 219,90</span>
+                </div>
+                <div class="rating">⭐⭐⭐⭐ (123)</div>
+                <button
+                  class="btn-add-cart"
+                  data-nome="Casaco Inverno"
+                  data-preco="219.90"
+                >
+                  Adicionar ao Carrinho
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Aba Tênis -->
+          <div id="tenis" class="tab-pane">
+            <div class="produtos-grid">
+              <div class="produto-card">
+                <div class="produto-img">👟</div>
+                <h3>Tênis Esportivo</h3>
+                <p class="categoria-tag">Tênis</p>
+                <div class="preco">
+                  <span class="preco-original">R$ 199,90</span>
+                  <span class="preco-desconto">R$ 129,90</span>
+                </div>
+                <div class="rating">⭐⭐⭐⭐⭐ (567)</div>
+                <button
+                  class="btn-add-cart"
+                  data-nome="Tênis Esportivo"
+                  data-preco="129.90"
+                >
+                  Adicionar ao Carrinho
+                </button>
+              </div>
+              <div class="produto-card">
+                <div class="produto-img">👟</div>
+                <h3>Tênis Casual Preto</h3>
+                <p class="categoria-tag">Tênis</p>
+                <div class="preco">
+                  <span class="preco-original">R$ 149,90</span>
+                  <span class="preco-desconto">R$ 99,90</span>
+                </div>
+                <div class="rating">⭐⭐⭐⭐ (432)</div>
+                <button
+                  class="btn-add-cart"
+                  data-nome="Tênis Casual Preto"
+                  data-preco="99.90"
+                >
+                  Adicionar ao Carrinho
+                </button>
+              </div>
+              <div class="produto-card">
+                <div class="produto-img">👟</div>
+                <h3>Tênis Running</h3>
+                <p class="categoria-tag">Tênis</p>
+                <div class="preco">
+                  <span class="preco-original">R$ 249,90</span>
+                  <span class="preco-desconto">R$ 179,90</span>
+                </div>
+                <div class="rating">⭐⭐⭐⭐⭐ (789)</div>
+                <button
+                  class="btn-add-cart"
+                  data-nome="Tênis Running"
+                  data-preco="179.90"
+                >
+                  Adicionar ao Carrinho
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Aba Acessórios -->
+          <div id="acessorios" class="tab-pane">
+            <div class="produtos-grid">
+              <div class="produto-card">
+                <div class="produto-img">🧢</div>
+                <h3>Boné Ajustável</h3>
+                <p class="categoria-tag">Acessórios</p>
+                <div class="preco">
+                  <span class="preco-original">R$ 49,90</span>
+                  <span class="preco-desconto">R$ 29,90</span>
+                </div>
+                <div class="rating">⭐⭐⭐⭐ (123)</div>
+                <button
+                  class="btn-add-cart"
+                  data-nome="Boné Ajustável"
+                  data-preco="29.90"
+                >
+                  Adicionar ao Carrinho
+                </button>
+              </div>
+              <div class="produto-card">
+                <div class="produto-img">⌚</div>
+                <h3>Relógio Casual</h3>
+                <p class="categoria-tag">Acessórios</p>
+                <div class="preco">
+                  <span class="preco-original">R$ 179,90</span>
+                  <span class="preco-desconto">R$ 129,90</span>
+                </div>
+                <div class="rating">⭐⭐⭐⭐⭐ (456)</div>
+                <button
+                  class="btn-add-cart"
+                  data-nome="Relógio Casual"
+                  data-preco="129.90"
+                >
+                  Adicionar ao Carrinho
+                </button>
+              </div>
+              <div class="produto-card">
+                <div class="produto-img">🧤</div>
+                <h3>Luva Premium</h3>
+                <p class="categoria-tag">Acessórios</p>
+                <div class="preco">
+                  <span class="preco-original">R$ 79,90</span>
+                  <span class="preco-desconto">R$ 59,90</span>
+                </div>
+                <div class="rating">⭐⭐⭐⭐ (89)</div>
+                <button
+                  class="btn-add-cart"
+                  data-nome="Luva Premium"
+                  data-preco="59.90"
+                >
+                  Adicionar ao Carrinho
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODAL DO CARRINHO -->
+    <div id="cartModal" class="modal">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>🛒 Seu Carrinho</h2>
+        <div id="cartItems" class="cart-items"></div>
+        <div class="cart-summary">
+          <h3>Total: <span id="cartTotal">R$ 0,00</span></h3>
+          <button id="btnCheckout" class="btn-primary">
+            Ir para Pagamento
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODAL DE PAGAMENTO -->
+    <div id="paymentModal" class="modal">
+      <div class="modal-content payment-form">
+        <span class="close">&times;</span>
+        <h2>💳 Pagamento</h2>
+
+        <div class="payment-section">
+          <h3>Resumo do Pedido</h3>
+          <div id="paymentSummary" class="payment-summary"></div>
+        </div>
+
+        <div class="payment-section">
+          <h3>Dados Pessoais</h3>
+          <input
+            type="text"
+            id="fullName"
+            placeholder="Nome Completo"
+            required
+          />
+          <input type="email" id="email" placeholder="E-mail" required />
+          <input type="tel" id="phone" placeholder="Telefone" required />
+        </div>
+
+        <div class="payment-section">
+          <h3>Endereço de Entrega</h3>
+          <input type="text" id="address" placeholder="Rua" required />
+          <input type="text" id="number" placeholder="Número" required />
+          <input
+            type="text"
+            id="complement"
+            placeholder="Complemento (opcional)"
+          />
+          <input type="text" id="neighborhood" placeholder="Bairro" required />
+          <input type="text" id="city" placeholder="Cidade" required />
+          <input type="text" id="state" placeholder="Estado (UF)" required />
+          <input type="text" id="zipcode" placeholder="CEP" required />
+        </div>
+
+        <div class="payment-section">
+          <h3>Método de Pagamento</h3>
+          <div class="payment-methods">
+            <label
+              ><input
+                type="radio"
+                name="paymentMethod"
+                value="credit"
+                checked
+              />
+              Cartão de Crédito</label
+            >
+            <label
+              ><input type="radio" name="paymentMethod" value="debit" /> Cartão
+              de Débito</label
+            >
+            <label
+              ><input type="radio" name="paymentMethod" value="pix" />
+              PIX</label
+            >
+          </div>
+        </div>
+
+        <div class="payment-section" id="creditCardSection">
+          <h3>Dados do Cartão</h3>
+          <input
+            type="text"
+            id="cardName"
+            placeholder="Nome no Cartão"
+            required
+          />
+          <input
+            type="text"
+            id="cardNumber"
+            placeholder="Número do Cartão"
+            maxlength="19"
+            required
+          />
+          <div class="card-row">
+            <input
+              type="text"
+              id="expiryDate"
+              placeholder="MM/AA"
+              maxlength="5"
+              required
+            />
+            <input
+              type="text"
+              id="cvv"
+              placeholder="CVV"
+              maxlength="3"
+              required
+            />
+          </div>
+        </div>
+
+        <button
+          id="btnFinalize"
+          class="btn-primary"
+          style="width: 100%; margin-top: 20px"
+        >
+          Finalizar Compra
+        </button>
+      </div>
+    </div>
+
+    <!-- PÁGINA DE SUCESSO -->
+    <div id="successModal" class="modal">
+      <div class="modal-content" style="text-align: center">
+        <span class="close">&times;</span>
+        <h2>✅ Pedido Confirmado!</h2>
+        <p id="successMessage" style="font-size: 16px; margin: 20px 0"></p>
+        <button id="btnContinue" class="btn-primary">
+          Continuar Comprando
+        </button>
+      </div>
+    </div>
+
+    <script src="script-produtos.js"></script>
+  </body>
+</html>

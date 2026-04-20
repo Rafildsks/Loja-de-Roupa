@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BackStage - Roupas Masculinas de Qualidade</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="image/images.jpg" />
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header class="header">
+      <div class="container">
+        <div class="header-top">
+          <div class="logo">
+            <h1>BackStage</h1>
+            <p class="tagline">Moda Masculina Premium</p>
+          </div>
+          <div class="header-right">
+            <input
+              type="text"
+              class="search-box"
+              placeholder="Buscar produtos..."
+            />
+            <div class="cart">
+              <span class="cart-icon">🛒</span>
+              <span class="cart-count">0</span>
+            </div>
+            <div class="user-menu">
+              <span class="user-icon">👤</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- NAVEGAÇÃO -->
+        <nav class="navbar">
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li class="dropdown">
+              <a href="#categorias">Categorias ▼</a>
+              <div class="dropdown-content">
+                <a href="#camisetas">Camisetas</a>
+                <a href="#calcas">Calças</a>
+                <a href="#jaquetas">Jaquetas</a>
+                <a href="#tenis">Tênis</a>
+                <a href="#acessorios">Acessórios</a>
+              </div>
+            </li>
+            <li><a href="#promocoes">Promoções</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="hero-content">
+        <h2>Bem-vindo à BackStage</h2>
+        <p>
+          Descubra a melhor coleção de roupas masculinas de qualidade premium
+        </p>
+        <button class="btn-primary">Explorar Coleção</button>
+      </div>
+    </section>
+
+    <!-- CATEGORIAS (Cards) -->
+    <section id="categorias" class="categorias">
+      <div class="container">
+        <h2>Nossas Categorias</h2>
+        <div class="categorias-grid">
+          <a
+            href="produtos.html?categoria=camisetas"
+            class="categoria-card categoria-link"
+          >
+            <div class="categoria-img">👕</div>
+            <h3>Camisetas</h3>
+            <p>Camisetas básicas e estampadas</p>
+            <span class="btn-ver">Ver Produtos →</span>
+          </a>
+          <a
+            href="produtos.html?categoria=calcas"
+            class="categoria-card categoria-link"
+          >
+            <div class="categoria-img">👖</div>
+            <h3>Calças</h3>
+            <p>Jeans, chinos e sociais</p>
+            <span class="btn-ver">Ver Produtos →</span>
+          </a>
+          <a
+            href="produtos.html?categoria=jaquetas"
+            class="categoria-card categoria-link"
+          >
+            <div class="categoria-img">🧥</div>
+            <h3>Jaquetas</h3>
+            <p>Blusões e casacos</p>
+            <span class="btn-ver">Ver Produtos →</span>
+          </a>
+          <a
+            href="produtos.html?categoria=tenis"
+            class="categoria-card categoria-link"
+          >
+            <div class="categoria-img">👟</div>
+            <h3>Tênis</h3>
+            <p>Tênis esportivos e casuais</p>
+            <span class="btn-ver">Ver Produtos →</span>
+          </a>
+          <a
+            href="produtos.html?categoria=acessorios"
+            class="categoria-card categoria-link"
+          >
+            <div class="categoria-img">🧢</div>
+            <h3>Acessórios</h3>
+            <p>Bonés, relógios e mais</p>
+            <span class="btn-ver">Ver Produtos →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- BANNER PROMOCIONAL -->
+    <section class="banner-promo">
+      <div class="container">
+        <h2>Promoção Especial</h2>
+        <p>Ganhe 30% de desconto em toda a coleção com o código: BACKSTAGE30</p>
+        <button class="btn-secondary">Copiar Código</button>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="sobre">
+      <div class="container">
+        <h2>Sobre a BackStage</h2>
+        <div class="sobre-content">
+          <p>
+            A BackStage é a sua loja de referência para roupas masculinas de
+            qualidade. Com mais de 10 anos de experiência, oferecemos as
+            melhores marcas e coleções com preços competitivos e atendimento de
+            excelência.
+          </p>
+          <div class="sobre-features">
+            <div class="feature">
+              <span class="feature-icon">✓</span>
+              <h4>Frete Grátis</h4>
+              <p>Acima de R$ 100</p>
+            </div>
+            <div class="feature">
+              <span class="feature-icon">✓</span>
+              <h4>Garantia</h4>
+              <p>100% satisfação</p>
+            </div>
+            <div class="feature">
+              <span class="feature-icon">✓</span>
+              <h4>Parcelamento</h4>
+              <p>Até 12x sem juros</p>
+            </div>
+            <div class="feature">
+              <span class="feature-icon">✓</span>
+              <h4>Devoluções</h4>
+              <p>30 dias de garantia</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter">
+      <div class="container">
+        <h2>Inscreva-se na Newsletter</h2>
+        <p>Receba nossas promoções e lançamentos exclusivos</p>
+        <div class="newsletter-form">
+          <input type="email" placeholder="Seu e-mail" required />
+          <button class="btn-primary">Inscrever</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h4>BackStage</h4>
+            <p>Sua loja de roupas masculinas de confiança</p>
+          </div>
+          <div class="footer-section">
+            <h4>Navegação</h4>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#categorias">Categorias</a></li>
+              <li><a href="#promocoes">Promoções</a></li>
+              <li><a href="#sobre">Sobre</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Contato</h4>
+            <ul>
+              <li>📧 contato@backstage.com.br</li>
+              <li>📱 (85) 98765-4321</li>
+              <li>📍 Fortaleza, CE</li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Redes Sociais</h4>
+            <div class="social-links">
+              <a href="#">Facebook</a>
+              <a href="#">Instagram</a>
+              <a href="#">Twitter</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2024 BackStage. Todos os direitos reservados.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- MODAL DO CARRINHO -->
+    <div id="cartModal" class="modal">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>🛒 Seu Carrinho</h2>
+        <div id="cartItems" class="cart-items"></div>
+        <div class="cart-summary">
+          <h3>Total: <span id="cartTotal">R$ 0,00</span></h3>
+          <button id="btnCheckout" class="btn-primary">
+            Ir para Pagamento
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODAL DE PAGAMENTO -->
+    <div id="paymentModal" class="modal">
+      <div class="modal-content payment-form">
+        <span class="close">&times;</span>
+        <h2>💳 Pagamento</h2>
+
+        <div class="payment-section">
+          <h3>Resumo do Pedido</h3>
+          <div id="paymentSummary" class="payment-summary"></div>
+        </div>
+
+        <div class="payment-section">
+          <h3>Dados Pessoais</h3>
+          <input
+            type="text"
+            id="fullName"
+            placeholder="Nome Completo"
+            required
+          />
+          <input type="email" id="email" placeholder="E-mail" required />
+          <input type="tel" id="phone" placeholder="Telefone" required />
+        </div>
+
+        <div class="payment-section">
+          <h3>Endereço de Entrega</h3>
+          <input type="text" id="address" placeholder="Rua" required />
+          <input type="text" id="number" placeholder="Número" required />
+          <input
+            type="text"
+            id="complement"
+            placeholder="Complemento (opcional)"
+          />
+          <input type="text" id="neighborhood" placeholder="Bairro" required />
+          <input type="text" id="city" placeholder="Cidade" required />
+          <input type="text" id="state" placeholder="Estado (UF)" required />
+          <input type="text" id="zipcode" placeholder="CEP" required />
+        </div>
+
+        <div class="payment-section">
+          <h3>Método de Pagamento</h3>
+          <div class="payment-methods">
+            <label
+              ><input
+                type="radio"
+                name="paymentMethod"
+                value="credit"
+                checked
+              />
+              Cartão de Crédito</label
+            >
+            <label
+              ><input type="radio" name="paymentMethod" value="debit" /> Cartão
+              de Débito</label
+            >
+            <label
+              ><input type="radio" name="paymentMethod" value="pix" />
+              PIX</label
+            >
+          </div>
+        </div>
+
+        <div class="payment-section" id="creditCardSection">
+          <h3>Dados do Cartão</h3>
+          <input
+            type="text"
+            id="cardName"
+            placeholder="Nome no Cartão"
+            required
+          />
+          <input
+            type="text"
+            id="cardNumber"
+            placeholder="Número do Cartão"
+            maxlength="19"
+            required
+          />
+          <div class="card-row">
+            <input
+              type="text"
+              id="expiryDate"
+              placeholder="MM/AA"
+              maxlength="5"
+              required
+            />
+            <input
+              type="text"
+              id="cvv"
+              placeholder="CVV"
+              maxlength="3"
+              required
+            />
+          </div>
+        </div>
+
+        <button
+          id="btnFinalize"
+          class="btn-primary"
+          style="width: 100%; margin-top: 20px"
+        >
+          Finalizar Compra
+        </button>
+      </div>
+    </div>
+
+    <!-- MODAL DE SUCESSO -->
+    <div id="successModal" class="modal">
+      <div class="modal-content" style="text-align: center">
+        <span class="close">&times;</span>
+        <h2>✅ Pedido Confirmado!</h2>
+        <p id="successMessage" style="font-size: 16px; margin: 20px 0"></p>
+        <button id="btnContinue" class="btn-primary">
+          Continuar Comprando
+        </button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
